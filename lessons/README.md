@@ -23,3 +23,15 @@
 | 10 | [Change risk and action items](week-02/day-10-change-risk-and-action-items.md) | 礼貌提出担忧并总结行动项 | `WIP`, `TBD` |
 
 完成 Week 2 后，复述五个虚构场景，并用自己的话解释本周缩写。周末模拟一次10～15分钟会议，练习“状态汇报—澄清—提出担忧—确认负责人—总结行动项”的完整流程。
+
+## Week 3 — Delivery and Operations
+
+| Day | Topic | Main skill | Abbreviations |
+|---:|---|---|---|
+| 11 | [API progress and priorities](week-03/day-11-api-progress-and-priorities.md) | 汇报API进度并确定交付优先级 | `POC`, `WIP` |
+| 12 | [Code review and release timeline](week-03/day-12-code-review-and-release-timeline.md) | 讨论代码评审、范围和发布时间线 | `ETA`, `TBC` |
+| 13 | [Deployment check and rollback](week-03/day-13-deployment-check-and-rollback.md) | 说明部署检查、调查计划和回滚条件 | `CI`, `BAU` |
+| 14 | [Release handoff and ownership](week-03/day-14-release-handoff-and-ownership.md) | 澄清发布标准、负责人和截止时间 | `POC`, `EOD` |
+| 15 | [Incident review and action items](week-03/day-15-incident-review-and-action-items.md) | 礼貌提出风险并总结复盘行动项 | `SLA`, `TBD` |
+
+完成 Week 3 后，复述五个虚构场景，并对比 `POC` 的两种含义。周末模拟一次10～15分钟交付会议，练习“进度汇报—时间线协商—问题调查—发布交接—事件复盘”的完整流程。
