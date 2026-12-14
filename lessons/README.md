@@ -35,3 +35,15 @@
 | 15 | [Incident review and action items](week-03/day-15-incident-review-and-action-items.md) | 礼貌提出风险并总结复盘行动项 | `SLA`, `TBD` |
 
 完成 Week 3 后，复述五个虚构场景，并对比 `POC` 的两种含义。周末模拟一次10～15分钟交付会议，练习“进度汇报—时间线协商—问题调查—发布交接—事件复盘”的完整流程。
+
+## Week 4 — Capacity, Performance, and Change Control
+
+| Day | Topic | Main skill | Abbreviations |
+|---:|---|---|---|
+| 16 | [Cloud capacity and priorities](week-04/day-16-cloud-capacity-and-priorities.md) | 汇报容量状态并确认工作优先级 | `WIP`, `TBD` |
+| 17 | [Performance test and release date](week-04/day-17-performance-test-and-release-date.md) | 讨论测试结果、时间风险和替代方案 | `ETA`, `TBC` |
+| 18 | [Monitoring alert and slow response](week-04/day-18-monitoring-alert-and-slow-response.md) | 复盘告警、说明未知原因和风险 | `BAU`, `SLA` |
+| 19 | [Migration dependency and contacts](week-04/day-19-migration-dependency-and-contacts.md) | 澄清跨团队依赖、联系人和期限 | `POC`, `OOO` |
+| 20 | [Change window and action items](week-04/day-20-change-window-and-action-items.md) | 礼貌提出担忧并确认决策和行动项 | `TBD`, `EOD` |
+
+完成 Week 4 后，复述五个虚构场景，并解释容量、性能、告警和变更窗口之间的关系。周末模拟一次10～15分钟变更会议，练习“容量汇报—性能评审—告警跟进—依赖澄清—窗口决策”的完整流程。
