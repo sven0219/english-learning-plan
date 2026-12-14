@@ -47,3 +47,15 @@
 | 20 | [Change window and action items](week-04/day-20-change-window-and-action-items.md) | 礼貌提出担忧并确认决策和行动项 | `TBD`, `EOD` |
 
 完成 Week 4 后，复述五个虚构场景，并解释容量、性能、告警和变更窗口之间的关系。周末模拟一次10～15分钟变更会议，练习“容量汇报—性能评审—告警跟进—依赖澄清—窗口决策”的完整流程。
+
+## Week 5 — Release Readiness and Phase Wrap-Up
+
+| Day | Topic | Main skill | Abbreviations |
+|---:|---|---|---|
+| 21 | [Release readiness and open items](week-05/day-21-release-readiness-and-open-items.md) | 汇报发布准备状态并排定优先级 | `WIP`, `ETA` |
+| 22 | [Acceptance test feedback and release plan](week-05/day-22-acceptance-test-feedback-and-release-plan.md) | 讨论测试反馈、范围调整和发布日期 | `TBC`, `EOD` |
+| 23 | [Backup check failure](week-05/day-23-backup-check-failure.md) | 复盘备份失败并确认服务状态 | `BAU`, `SLA` |
+| 24 | [Access request and polite follow-up](week-05/day-24-access-request-and-follow-up.md) | 澄清联系人并礼貌推动审批 | `POC`, `ASAP` |
+| 25 | [Phase review: value and next steps](week-05/day-25-phase-review-value-and-next-steps.md) | 用指标总结成果并确认下一步 | `KPI`, `ROI` |
+
+完成 Week 5 后，Phase 2（交付与运维）结束。复述五个虚构场景，并用简单英语解释 `WIP`、`ETA`、`TBC`、`BAU`、`SLA`、`POC`、`ASAP`、`KPI` 和 `ROI`。周末模拟一次10～15分钟阶段总结会议，练习“发布准备—测试反馈—故障跟进—权限推动—价值回顾”的完整流程，并为 Week 6 的商务协作阶段做准备。
